@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aircraftreg"
+version = "0.1.0"
+description = "AircraftReg Three-State Benchmark & Reverse Evidence Bridging (REB)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "torch>=2.1.0",
+  "torchvision>=0.16.0",
+  "transformers>=4.44.0",
+  "numpy>=1.24.0",
+  "scipy>=1.11.0",
+  "Pillow>=10.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["aircraftreg*"]

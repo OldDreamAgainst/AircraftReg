@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Raw third-party imagery (NEVER commit raw dataset photos!)
+data/
+datasets/
+images/
+crops/
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.tif
+*.tiff
+
+# Model weights, feature caches, and training outputs (host via Releases / HF)
+runs/
+checkpoints/
+weights/
+caches/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.h5
+*.npz
+*.npy
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
